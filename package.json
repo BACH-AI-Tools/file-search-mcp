@@ -1,0 +1,23 @@
+{
+  "name": "@bachstudio/mcp-file-search",
+  "version": "1.0.0",
+  "description": "File Search MCP Server - Model Context Protocol server for file searching",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch & node --watch dist/index.js"
+  },
+  "keywords": ["mcp", "file-search", "search", "model-context-protocol"],
+  "author": "BACH Studio",
+  "license": "MIT",
+  "dependencies": {
+    "fast-glob": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
+
